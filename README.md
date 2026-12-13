@@ -1,5 +1,8 @@
 Group14 – Customer Shopping Data Analysis
 
+RESEARCH QUESTION (RQ)
+Is there a difference in the mean spending of customers among five major metropolitan cities in India—Bengaluru, Chennai, Delhi, Kolkata and Mumbai?
+
 OVERVIEW
 Our project focuses on analysing customer shopping data using R. The aim is to explore customer characteristics and shopping behaviour through data cleaning, descriptive statistics, cross-tabulation, visualisation and statistical hypothesis testing. We analyze how customer demographics, income, credit scores and spending scores vary from city to city.
 
