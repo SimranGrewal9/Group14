@@ -62,6 +62,15 @@ hist(
   xlim = c(0, 100)
 )
 
+# Add a legend to the plot
+legend(
+  "topright",
+  legend = "Mean Spending Score",
+  fill = "skyblue",
+  border = "white",
+  bty = "n"
+)
+
 # Remove missing or non-finite scores
 scores <- df_mean$SpendingScore[is.finite(df_mean$SpendingScore)]
 
