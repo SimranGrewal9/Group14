@@ -1,8 +1,10 @@
 # Clean city labels (removes stray spaces that can affect labels)
 # Clean city labels
+# Remove extra spaces from city names to keep labels consistent
 df$City <- factor(trimws(as.character(df$City)))
 
 # Define colours for the cities
+# Define five different shades of green for the cities
 city_colors <- c(
   "#D9F0D3",
   "#A6DBA0",
@@ -12,11 +14,14 @@ city_colors <- c(
 )
 
 # Create plots folder if it doesn't exist
+# Create a plots folder if it does not already exist
 if (!dir.exists("plots")) {
   dir.create("plots")
 }
 
 # Save boxplot as PNG
+# Set up a PNG file to save the boxplot
+# Specify the image width, height and resolution
 png(
   filename = file.path("plots", "boxplot.png"),
   width = 1200,
@@ -24,10 +29,11 @@ png(
   res = 120
 )
 
+# Create a boxplot to compare spending scores across different cities
 boxplot(
   SpendingScore ~ City,
   data = df,
-  main = "Spending Score by City",
+  main = "Customer Spending Score by City",
   xlab = "City",
   ylab = "Spending Score",
   col = city_colors,
@@ -37,6 +43,8 @@ boxplot(
   cex.lab = 1.1,
   outline = TRUE
 )
+
+# Add a legend to identify the cities and their colours
 legend(
   "topright",
   legend = levels(as.factor(df$City)),
@@ -46,4 +54,5 @@ legend(
   cex = 0.8
 )
 
+# Close the PNG graphics device after saving the plot
 dev.off() 
