@@ -1,6 +1,6 @@
 # Test and Analysis
 
-#Define RQ: Is there a difference in the mean spending of customers among five major metropolitan cities in India—Bengaluru, Chennai, Delhi, Kolkata and Mumbai?
+#Define RQ: Is there a difference in the mean spending of customers among five major metropolitan cities in India v/s Bengaluru, Chennai, Delhi, Kolkata and Mumbai?
 #Define Null Hypothesis H0: There is no difference in the mean spending of customers among five major metropolitan cities in India- Bengaluru, Chennai, Delhi, Kolkata and Mumbai. 
 #Define Alternate Hypothesis Ha: There is a difference in the mean spending of customers among five major metropolitan cities in India- Bengaluru, Chennai, Delhi, Kolkata and Mumbai.
 
