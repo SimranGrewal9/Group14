@@ -37,5 +37,13 @@ boxplot(
   cex.lab = 1.1,
   outline = TRUE
 )
+legend(
+  "topright",
+  legend = levels(as.factor(df$City)),
+  fill = city_colors,
+  title = "City",
+  bty = "n",
+  cex = 0.8
+)
 
 dev.off() 
