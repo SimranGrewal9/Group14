@@ -33,7 +33,7 @@ png(
 boxplot(
   SpendingScore ~ City,
   data = df,
-  main = "Spending Score by City",
+  main = "Customer Spending Score by City",
   xlab = "City",
   ylab = "Spending Score",
   col = city_colors,
