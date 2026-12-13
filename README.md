@@ -70,7 +70,7 @@ Histogram – Distribution of Spending Score: It shows the distribution of custo
 
 4. Statistical Testing – Harsh
 
-Pairwise Wilcoxon rank-sum tests are used to compare spending score distributions between different pairs of cities. The analysis includes:
+Pairwise Wilcox tests are used to compare spending score distributions between different pairs of cities. The analysis includes:
 * Preparing the City and SpendingScore variables.
 * Performing pairwise Wilcoxon rank-sum tests.
 * Applying the Holm adjustment to account for multiple comparisons.
@@ -130,6 +130,3 @@ Simrandeep       Descriptive statistics
 Devika           Cross-tabulation
 Harsh            Statistical testing and analysis
 Rohan            Data visualisation and boxplot
-
-REPOSITORY 
-GitHub repository: https://github.com/girishdevika/Group14
