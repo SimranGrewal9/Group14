@@ -1,13 +1,13 @@
 # Test and Analysis
 
-#Define RQ _
-#Define Null Hypothesis H0_
-#Define Alternate Hypothesis Ha_
+#Define RQ: Is there a difference in the mean spending of customers among five major metropolitan cities in India v/s Bengaluru, Chennai, Delhi, Kolkata and Mumbai?
+#Define Null Hypothesis H0: There is no difference in the mean spending of customers among five major metropolitan cities in India- Bengaluru, Chennai, Delhi, Kolkata and Mumbai. 
+#Define Alternate Hypothesis Ha: There is a difference in the mean spending of customers among five major metropolitan cities in India- Bengaluru, Chennai, Delhi, Kolkata and Mumbai.
 
 df <- df_mean          #Called df_mean from previous split
 
 #Pairwise Wilcox Test
-#The pairwise Wilcoxon rank-sum test is used to compare the SpendingScore distributions between different pairs of cities.
+#The Wilcoxon rank-sum test is used to compare the SpendingScore distributions between different pairs of cities.
 #Test is non-parametric and is suitable for comparing two independent groups.
 
 #Clean the relevant columns
@@ -16,7 +16,7 @@ df <- df_mean          #Called df_mean from previous split
 df$City <- factor(trimws(as.character(df$City)))
 df$SpendingScore <- as.numeric(df$SpendingScore)
 
-#Pairwise Wilcoxon rank-sum tests with Holm correction
+#Wilcoxon rank-sum tests with Holm correction
 #Holm adjustment is applied to account for multiple comparisons as it helps control the overall probability of making a Type I error (rejecting a true null hypothesis)
 test_results<- pairwise.wilcox.test(
   x = df$SpendingScore,

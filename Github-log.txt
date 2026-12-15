@@ -1,0 +1,43 @@
+51a9fa0 2026-12-14 Daljit kaur optimize the code and add the comments with well structure code
+1fe183d 2026-12-14 Devika Delete 7COM1079_Final report_template.md
+d1e7203 2026-12-14 Devika Rename 7COM1079_Final report_template.docx to 7COM1079_Final report_template.md
+4568d4e 2026-12-14 Devika Uploaded final report file
+28b5296 2026-12-14 Devika Girish Added explanatory comments to the code
+8918e8c 2026-12-13 SimranGrewal9 Update Statistical Test Name in README
+8a004e9 2026-12-13 Harsh Optimised the RQ, Nullhypothesis and result
+b1b8ca7 2026-12-13 Harsh Merge branch 'main' of https://github.com/girishdevika/Group14
+6b09daf 2026-12-13 Devika Girish Executed main.R
+feebc97 2026-12-13 Harsh Updated the RQ and Hypothesis to optimise the results.
+c310e58 2026-12-13 Rohan Jatav Updated the plot title
+073e756 2026-12-13 Rohan Jatav Merge branch 'main' of https://github.com/girishdevika/Group14
+4d7493f 2026-12-13 Rohan Jatav updated comments on data visualization.
+8e53609 2026-12-13 Devika Girish Executed main.R to include legend in the plot.
+33b6008 2026-12-13 Rohan Jatav Added legend to the boxplot
+09c0cfb 2026-12-13 SimranGrewal9 Added Research Question to README
+f3e326d 2026-12-13 Devika Girish Added a legend to the plot
+887ec51 2026-12-13 Simrandeep Kaur Grewal Merge branch 'main' of https://github.com/girishdevika/Group14
+0fb36ba 2026-12-13 Simrandeep Kaur Grewal Documentation Update
+9981468 2026-12-13 Devika Delete 04_test_and_analysis_Harsh.R
+4ae4fe7 2026-12-13 SimranGrewal9 Update README.md
+d6f8efe 2026-12-13 SimranGrewal9 README Documentation
+45dd4f2 2026-12-12 Simrandeep Kaur Grewal Improved Wilcoxon Test Documentation and Interpretation
+f911d5e 2026-12-12 Simrandeep Kaur Grewal Enhanced Descriptive Statistics Analysis
+8dc04f0 2026-12-11 Devika Girish Update histogram PNG export settings
+f913047 2026-12-11 Devika Girish Filename rename for main.R
+197a415 2026-12-11 Devika Girish Corrected filenames of split files in R/
+308365f 2026-12-11 Devika Girish Updated filename
+0acbdd6 2026-12-11 Devika Girish filename typo corrected for main.R execution
+3806f79 2026-12-11 Devika Girish filename update
+860f87d 2026-12-11 Devika Girish Add main.R to run the spending analysis against customer city
+5d017e9 2026-12-11 Rohan Jatav Box plot for the test analysis data of spending score against the city
+07dd7c6 2026-12-09 Harsh Conducted the pairwise wilcox test on the spending score against city
+ed61f5e 2026-12-09 Simrandeep Kaur Grewal Refined comments on Descriptive Statistics and Analysis Summary
+a392a2b 2026-12-09 Daljit kaur Updated dataset path-09/12
+2066596 2026-12-09 Devika Delete 03_cross_tabulation_compute_Devika.R
+0d38d1e 2026-12-09 Devika Girish Cross Tabulation Computation and Histogram Plot on Dependent Variable $SpendingScore
+5fb48cc 2026-12-09 Devika Girish Cross Tabulation Computation and Histogram Plot on Dependent Variable $SpendingScore
+e1c0207 2026-12-07 Simrandeep Kaur Grewal Descriptive Statistics and Summary Analysis for Dataset
+f7e3c84 2026-12-07 Daljit kaur Loading DataSet and Cleaning
+9ed9557 2026-12-07 Devika Girish Move Dataset into data/ directory
+f76cf04 2026-12-07 Devika Girish Project Structure
+77661c8 2026-12-05 Devika Girish Shopping Customer Dataset for Group Assignment
